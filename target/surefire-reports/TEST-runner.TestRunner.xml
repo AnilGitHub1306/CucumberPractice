@@ -1,0 +1,323 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="runner.TestRunner" time="3.148" tests="12" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="17"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Users\Anil\eclipse-workspace\CucumberPractice\target\test-classes;C:\Users\Anil\eclipse-workspace\CucumberPractice\target\classes;C:\Users\Anil\.m2\repository\io\cucumber\cucumber-java\7.18.0\cucumber-java-7.18.0.jar;C:\Users\Anil\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\Anil\.m2\repository\io\cucumber\cucumber-junit\7.18.0\cucumber-junit-7.18.0.jar;C:\Users\Anil\.m2\repository\io\cucumber\cucumber-core\7.18.0\cucumber-core-7.18.0.jar;C:\Users\Anil\.m2\repository\io\cucumber\cucumber-gherkin\7.18.0\cucumber-gherkin-7.18.0.jar;C:\Users\Anil\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.18.0\cucumber-gherkin-messages-7.18.0.jar;C:\Users\Anil\.m2\repository\io\cucumber\gherkin\28.0.0\gherkin-28.0.0.jar;C:\Users\Anil\.m2\repository\io\cucumber\messages\24.1.0\messages-24.1.0.jar;C:\Users\Anil\.m2\repository\io\cucumber\testng-xml-formatter\0.1.0\testng-xml-formatter-0.1.0.jar;C:\Users\Anil\.m2\repository\io\cucumber\query\12.1.2\query-12.1.2.jar;C:\Users\Anil\.m2\repository\io\cucumber\tag-expressions\6.1.0\tag-expressions-6.1.0.jar;C:\Users\Anil\.m2\repository\io\cucumber\cucumber-expressions\17.1.0\cucumber-expressions-17.1.0.jar;C:\Users\Anil\.m2\repository\io\cucumber\datatable\7.18.0\datatable-7.18.0.jar;C:\Users\Anil\.m2\repository\io\cucumber\cucumber-plugin\7.18.0\cucumber-plugin-7.18.0.jar;C:\Users\Anil\.m2\repository\io\cucumber\docstring\7.18.0\docstring-7.18.0.jar;C:\Users\Anil\.m2\repository\io\cucumber\html-formatter\21.3.1\html-formatter-21.3.1.jar;C:\Users\Anil\.m2\repository\io\cucumber\junit-xml-formatter\0.4.0\junit-xml-formatter-0.4.0.jar;C:\Users\Anil\.m2\repository\io\cucumber\ci-environment\10.0.1\ci-environment-10.0.1.jar;C:\Users\Anil\.m2\repository\junit\junit\4.13.2\junit-4.13.2.jar;C:\Users\Anil\.m2\repository\org\hamcrest\hamcrest-core\1.3\hamcrest-core-1.3.jar;"/>
+    <property name="java.vm.vendor" value="Eclipse Adoptium"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://adoptium.net/"/>
+    <property name="user.timezone" value="Asia/Calcutta"/>
+    <property name="os.name" value="Windows 10"/>
+    <property name="java.vm.specification.version" value="17"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="IN"/>
+    <property name="sun.boot.library.path" value="C:\App\eclipse\eclipse-java-2023-06-R-win32-x86_64\eclipse\plugins\org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_17.0.8.v20230801-1951\jre\bin"/>
+    <property name="sun.java.command" value="C:\Users\Anil\AppData\Local\Temp\surefire7321962570568463228\surefirebooter-20240603200901905_3.jar C:\Users\Anil\AppData\Local\Temp\surefire7321962570568463228 2024-06-03T20-09-01_354-jvmRun1 surefire-20240603200901905_1tmp surefire_0-20240603200901905_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="C:\Users\Anil\eclipse-workspace\CucumberPractice\target\test-classes;C:\Users\Anil\eclipse-workspace\CucumberPractice\target\classes;C:\Users\Anil\.m2\repository\io\cucumber\cucumber-java\7.18.0\cucumber-java-7.18.0.jar;C:\Users\Anil\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\Anil\.m2\repository\io\cucumber\cucumber-junit\7.18.0\cucumber-junit-7.18.0.jar;C:\Users\Anil\.m2\repository\io\cucumber\cucumber-core\7.18.0\cucumber-core-7.18.0.jar;C:\Users\Anil\.m2\repository\io\cucumber\cucumber-gherkin\7.18.0\cucumber-gherkin-7.18.0.jar;C:\Users\Anil\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.18.0\cucumber-gherkin-messages-7.18.0.jar;C:\Users\Anil\.m2\repository\io\cucumber\gherkin\28.0.0\gherkin-28.0.0.jar;C:\Users\Anil\.m2\repository\io\cucumber\messages\24.1.0\messages-24.1.0.jar;C:\Users\Anil\.m2\repository\io\cucumber\testng-xml-formatter\0.1.0\testng-xml-formatter-0.1.0.jar;C:\Users\Anil\.m2\repository\io\cucumber\query\12.1.2\query-12.1.2.jar;C:\Users\Anil\.m2\repository\io\cucumber\tag-expressions\6.1.0\tag-expressions-6.1.0.jar;C:\Users\Anil\.m2\repository\io\cucumber\cucumber-expressions\17.1.0\cucumber-expressions-17.1.0.jar;C:\Users\Anil\.m2\repository\io\cucumber\datatable\7.18.0\datatable-7.18.0.jar;C:\Users\Anil\.m2\repository\io\cucumber\cucumber-plugin\7.18.0\cucumber-plugin-7.18.0.jar;C:\Users\Anil\.m2\repository\io\cucumber\docstring\7.18.0\docstring-7.18.0.jar;C:\Users\Anil\.m2\repository\io\cucumber\html-formatter\21.3.1\html-formatter-21.3.1.jar;C:\Users\Anil\.m2\repository\io\cucumber\junit-xml-formatter\0.4.0\junit-xml-formatter-0.4.0.jar;C:\Users\Anil\.m2\repository\io\cucumber\ci-environment\10.0.1\ci-environment-10.0.1.jar;C:\Users\Anil\.m2\repository\junit\junit\4.13.2\junit-4.13.2.jar;C:\Users\Anil\.m2\repository\org\hamcrest\hamcrest-core\1.3\hamcrest-core-1.3.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\Anil"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2023-07-18"/>
+    <property name="java.home" value="C:\App\eclipse\eclipse-java-2023-06-R-win32-x86_64\eclipse\plugins\org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_17.0.8.v20230801-1951\jre"/>
+    <property name="file.separator" value="\"/>
+    <property name="style.color" value="always"/>
+    <property name="basedir" value="C:\Users\Anil\eclipse-workspace\CucumberPractice"/>
+    <property name="java.vm.compressedOopsMode" value="32-bit"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\Anil\AppData\Local\Temp\surefire7321962570568463228\surefirebooter-20240603200901905_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="17.0.8+7"/>
+    <property name="user.name" value="Anil"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="Cp1252"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Temurin-17.0.8+7"/>
+    <property name="localRepository" value="C:\Users\Anil\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/adoptium/adoptium-support/issues"/>
+    <property name="java.io.tmpdir" value="C:\Users\Anil\AppData\Local\Temp\"/>
+    <property name="java.version" value="17.0.8"/>
+    <property name="user.dir" value="C:\Users\Anil\eclipse-workspace\CucumberPractice"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\App\eclipse\eclipse-java-2023-06-R-win32-x86_64\eclipse\plugins\org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_17.0.8.v20230801-1951\jre\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:/App/eclipse/eclipse-java-2023-06-R-win32-x86_64/eclipse//plugins/org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_17.0.8.v20230801-1951/jre/bin/server;C:/App/eclipse/eclipse-java-2023-06-R-win32-x86_64/eclipse//plugins/org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_17.0.8.v20230801-1951/jre/bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\MySQL\MySQL Server 8.0\bin;C:\Users\Anil\apache-maven-3.9.7\bin;C:\Program Files\MySQL\MySQL Shell 8.0\bin\;C:\Users\Anil\AppData\Local\Microsoft\WindowsApps;;C:\App\eclipse\eclipse-java-2023-06-R-win32-x86_64\eclipse;;."/>
+    <property name="java.vm.info" value="mixed mode"/>
+    <property name="java.vendor" value="Eclipse Adoptium"/>
+    <property name="java.vm.version" value="17.0.8+7"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="61.0"/>
+  </properties>
+  <testcase name="Login with valide credentials. #1" classname="LogIn Functionality" time="0.34">
+    <system-out><![CDATA[
+@all @login @validecredentials @regression
+Scenario Outline: Login with valide credentials. &amp#27;[90m# src/test/resorces/features/LogIn.feature:15&amp#27;[0m
+++ Browser get opened for scenario - Login with valide credentials.
+>>Url entered
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mUser enter the url&amp#27;[0m                       &amp#27;[90m# stepDefinations.Test_LogIn_StepDefinations.user_enter_the_url()&amp#27;[0m
+>>valide user name provided as - admin
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mUser enter the valide username &amp#27;[0m&amp#27;[32m&amp#27;[1madmin&amp#27;[0m      &amp#27;[90m# stepDefinations.Test_LogIn_StepDefinations.user_enter_the_valide_username(java.lang.String)&amp#27;[0m
+>>Valide password is provided as - admin123
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mUser enter the valide password &amp#27;[0m&amp#27;[32m&amp#27;[1madmin123&amp#27;[0m    &amp#27;[90m# stepDefinations.Test_LogIn_StepDefinations.user_enter_the_valide_password(java.lang.String)&amp#27;[0m
+>>Login Button clicked
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mclick on login button.&amp#27;[0m                     &amp#27;[90m# stepDefinations.Test_LogIn_StepDefinations.click_on_login_button()&amp#27;[0m
+>>user login successfully
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mUser should able to login successfully.&amp#27;[0m   &amp#27;[90m# stepDefinations.Test_LogIn_StepDefinations.user_should_able_to_login_successfully()&amp#27;[0m
+++ Browser get closed for scenario - Login with valide credentials.
+]]></system-out>
+  </testcase>
+  <testcase name="Login with valide credentials. #2" classname="LogIn Functionality" time="0.032">
+    <system-out><![CDATA[
+@all @login @validecredentials @regression
+Scenario Outline: Login with valide credentials. &amp#27;[90m# src/test/resorces/features/LogIn.feature:16&amp#27;[0m
+++ Browser get opened for scenario - Login with valide credentials.
+>>Url entered
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mUser enter the url&amp#27;[0m                       &amp#27;[90m# stepDefinations.Test_LogIn_StepDefinations.user_enter_the_url()&amp#27;[0m
+>>valide user name provided as - admin1
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mUser enter the valide username &amp#27;[0m&amp#27;[32m&amp#27;[1madmin1&amp#27;[0m     &amp#27;[90m# stepDefinations.Test_LogIn_StepDefinations.user_enter_the_valide_username(java.lang.String)&amp#27;[0m
+>>Valide password is provided as - admin124
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mUser enter the valide password &amp#27;[0m&amp#27;[32m&amp#27;[1madmin124&amp#27;[0m    &amp#27;[90m# stepDefinations.Test_LogIn_StepDefinations.user_enter_the_valide_password(java.lang.String)&amp#27;[0m
+>>Login Button clicked
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mclick on login button.&amp#27;[0m                     &amp#27;[90m# stepDefinations.Test_LogIn_StepDefinations.click_on_login_button()&amp#27;[0m
+>>user login successfully
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mUser should able to login successfully.&amp#27;[0m   &amp#27;[90m# stepDefinations.Test_LogIn_StepDefinations.user_should_able_to_login_successfully()&amp#27;[0m
+++ Browser get closed for scenario - Login with valide credentials.
+]]></system-out>
+  </testcase>
+  <testcase name="Login with valide credentials. #3" classname="LogIn Functionality" time="0.15">
+    <system-out><![CDATA[
+@all @login @validecredentials @regression
+Scenario Outline: Login with valide credentials. &amp#27;[90m# src/test/resorces/features/LogIn.feature:17&amp#27;[0m
+++ Browser get opened for scenario - Login with valide credentials.
+>>Url entered
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mUser enter the url&amp#27;[0m                       &amp#27;[90m# stepDefinations.Test_LogIn_StepDefinations.user_enter_the_url()&amp#27;[0m
+>>valide user name provided as - admin2
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mUser enter the valide username &amp#27;[0m&amp#27;[32m&amp#27;[1madmin2&amp#27;[0m     &amp#27;[90m# stepDefinations.Test_LogIn_StepDefinations.user_enter_the_valide_username(java.lang.String)&amp#27;[0m
+>>Valide password is provided as - admin125
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mUser enter the valide password &amp#27;[0m&amp#27;[32m&amp#27;[1madmin125&amp#27;[0m    &amp#27;[90m# stepDefinations.Test_LogIn_StepDefinations.user_enter_the_valide_password(java.lang.String)&amp#27;[0m
+>>Login Button clicked
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mclick on login button.&amp#27;[0m                     &amp#27;[90m# stepDefinations.Test_LogIn_StepDefinations.click_on_login_button()&amp#27;[0m
+>>user login successfully
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mUser should able to login successfully.&amp#27;[0m   &amp#27;[90m# stepDefinations.Test_LogIn_StepDefinations.user_should_able_to_login_successfully()&amp#27;[0m
+++ Browser get closed for scenario - Login with valide credentials.
+]]></system-out>
+  </testcase>
+  <testcase name="Login with invalide credentials." classname="LogIn Functionality" time="0.103">
+    <system-out><![CDATA[
+@all @regression
+Scenario: Login with invalide credentials.       &amp#27;[90m# src/test/resorces/features/LogIn.feature:21&amp#27;[0m
+++ Browser get opened for scenario - Login with invalide credentials.
+>>Url entered
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mUser enter the url&amp#27;[0m                       &amp#27;[90m# stepDefinations.Test_LogIn_StepDefinations.user_enter_the_url()&amp#27;[0m
+>>Invalide user name entered as - xyz
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mUser enter the invalide username &amp#27;[0m&amp#27;[32m&amp#27;[1m"xyz"&amp#27;[0m&amp#27;[32m.&amp#27;[0m   &amp#27;[90m# stepDefinations.Test_LogIn_StepDefinations.user_enter_the_invalide_username(java.lang.String)&amp#27;[0m
+>>Invalide password is provided as - xyz123
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mUser enter the invalide password &amp#27;[0m&amp#27;[32m&amp#27;[1m"xyz123"&amp#27;[0m&amp#27;[32m.&amp#27;[0m &amp#27;[90m# stepDefinations.Test_LogIn_StepDefinations.user_enter_the_invalide_password(java.lang.String)&amp#27;[0m
+>>Login Button clicked
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mclick on login button.&amp#27;[0m                     &amp#27;[90m# stepDefinations.Test_LogIn_StepDefinations.click_on_login_button()&amp#27;[0m
+>>Proper massage getting
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mUser should get proper warning massage.&amp#27;[0m   &amp#27;[90m# stepDefinations.Test_LogIn_StepDefinations.user_should_get_proper_warning_massage()&amp#27;[0m
+++ Browser get closed for scenario - Login with invalide credentials.
+]]></system-out>
+  </testcase>
+  <testcase name="Login with valide username and invalide password." classname="LogIn Functionality" time="0.097">
+    <system-out><![CDATA[
+@smoke
+Scenario: Login with valide username and invalide password. &amp#27;[90m# src/test/resorces/features/LogIn.feature:28&amp#27;[0m
+Browser get opened for scenaio with @smoke tag
+++ Browser get opened for scenario - Login with valide username and invalide password.
+>>Url entered
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mUser enter the url&amp#27;[0m                                  &amp#27;[90m# stepDefinations.Test_LogIn_StepDefinations.user_enter_the_url()&amp#27;[0m
+>>valide user name provided as - "admin".
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mUser enter the valide username &amp#27;[0m&amp#27;[32m&amp#27;[1m"admin".&amp#27;[0m              &amp#27;[90m# stepDefinations.Test_LogIn_StepDefinations.user_enter_the_valide_username(java.lang.String)&amp#27;[0m
+>>Invalide password is provided as - xyz123
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mUser enter the invalide password &amp#27;[0m&amp#27;[32m&amp#27;[1m"xyz123"&amp#27;[0m&amp#27;[32m.&amp#27;[0m            &amp#27;[90m# stepDefinations.Test_LogIn_StepDefinations.user_enter_the_invalide_password(java.lang.String)&amp#27;[0m
+>>Login Button clicked
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mclick on login button.&amp#27;[0m                                &amp#27;[90m# stepDefinations.Test_LogIn_StepDefinations.click_on_login_button()&amp#27;[0m
+>>Proper massage getting
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mUser should get proper warning massage.&amp#27;[0m              &amp#27;[90m# stepDefinations.Test_LogIn_StepDefinations.user_should_get_proper_warning_massage()&amp#27;[0m
+Browser get closed for scenaio with @smoke tag
+++ Browser get closed for scenario - Login with valide username and invalide password.
+]]></system-out>
+  </testcase>
+  <testcase name="Login with invalide username and valide password." classname="LogIn Functionality" time="0.061">
+    <system-out><![CDATA[
+@all
+Scenario: Login with invalide username and valide password. &amp#27;[90m# src/test/resorces/features/LogIn.feature:35&amp#27;[0m
+++ Browser get opened for scenario - Login with invalide username and valide password.
+>>Url entered
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mUser enter the url&amp#27;[0m                                  &amp#27;[90m# stepDefinations.Test_LogIn_StepDefinations.user_enter_the_url()&amp#27;[0m
+>>Invalide user name entered as - xyz
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mUser enter the invalide username &amp#27;[0m&amp#27;[32m&amp#27;[1m"xyz"&amp#27;[0m&amp#27;[32m.&amp#27;[0m              &amp#27;[90m# stepDefinations.Test_LogIn_StepDefinations.user_enter_the_invalide_username(java.lang.String)&amp#27;[0m
+>>Valide password is provided as - "admin123".
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mUser enter the valide password &amp#27;[0m&amp#27;[32m&amp#27;[1m"admin123".&amp#27;[0m            &amp#27;[90m# stepDefinations.Test_LogIn_StepDefinations.user_enter_the_valide_password(java.lang.String)&amp#27;[0m
+>>Login Button clicked
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mclick on login button.&amp#27;[0m                                &amp#27;[90m# stepDefinations.Test_LogIn_StepDefinations.click_on_login_button()&amp#27;[0m
+>>Proper massage getting
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mUser should get proper warning massage.&amp#27;[0m              &amp#27;[90m# stepDefinations.Test_LogIn_StepDefinations.user_should_get_proper_warning_massage()&amp#27;[0m
+++ Browser get closed for scenario - Login with invalide username and valide password.
+]]></system-out>
+  </testcase>
+  <testcase name="Login without providing the any credential." classname="LogIn Functionality" time="0.045">
+    <system-out><![CDATA[
+@all @smoke
+Scenario: Login without providing the any credential. &amp#27;[90m# src/test/resorces/features/LogIn.feature:42&amp#27;[0m
+Browser get opened for scenaio with @smoke tag
+++ Browser get opened for scenario - Login without providing the any credential.
+>>Url entered
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mUser enter the url&amp#27;[0m                            &amp#27;[90m# stepDefinations.Test_LogIn_StepDefinations.user_enter_the_url()&amp#27;[0m
+>>Username is not entered
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mUser do not enter any username.&amp#27;[0m                &amp#27;[90m# stepDefinations.Test_LogIn_StepDefinations.user_do_not_enter_any_username()&amp#27;[0m
+>>password is not entered
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mUser do not enter any password.&amp#27;[0m                 &amp#27;[90m# stepDefinations.Test_LogIn_StepDefinations.user_do_not_enter_any_password()&amp#27;[0m
+>>Login Button clicked
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mclick on login button.&amp#27;[0m                          &amp#27;[90m# stepDefinations.Test_LogIn_StepDefinations.click_on_login_button()&amp#27;[0m
+>>Proper massage getting
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mUser should get proper warning massage.&amp#27;[0m        &amp#27;[90m# stepDefinations.Test_LogIn_StepDefinations.user_should_get_proper_warning_massage()&amp#27;[0m
+Browser get closed for scenaio with @smoke tag
+++ Browser get closed for scenario - Login without providing the any credential.
+]]></system-out>
+  </testcase>
+  <testcase name="Register with mandatory field" classname="Register functionality." time="0.128">
+    <system-out><![CDATA[
+@all
+Scenario: Register with mandatory field                                           &amp#27;[90m# src/test/resorces/features/Register.feature:7&amp#27;[0m
+++ Browser get opened for scenario - Register with mandatory field
+>>User navigated to the register account page
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mUser navagate to the register account page&amp#27;[0m                                &amp#27;[90m# stepDefinations.Test_Register_StepDefinations.user_navagate_to_the_register_account_page()&amp#27;[0m
+>>Usr enter first name field as - anil
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mUser enter firstname &amp#27;[0m&amp#27;[32m&amp#27;[1m"anil"&amp#27;[0m&amp#27;[32m in firstname text field&amp#27;[0m                        &amp#27;[90m# stepDefinations.Test_Register_StepDefinations.user_enter_firstname_in_firstname_text_field(java.lang.String)&amp#27;[0m
+>>Usr enter last name field as - adhav
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mUser enter lastname &amp#27;[0m&amp#27;[32m&amp#27;[1m"adhav"&amp#27;[0m&amp#27;[32m in lastname text field&amp#27;[0m                          &amp#27;[90m# stepDefinations.Test_Register_StepDefinations.user_enter_lastname_in_lastname_text_field(java.lang.String)&amp#27;[0m
+>>User enter emailid in email field as - aniladhav324@gmail.com
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mUser enter emailaddress &amp#27;[0m&amp#27;[32m&amp#27;[1m"aniladhav324@gmail.com"&amp#27;[0m&amp#27;[32m in emailaddress text field&amp#27;[0m &amp#27;[90m# stepDefinations.Test_Register_StepDefinations.user_enter_emailaddress_in_emailaddress_text_field(java.lang.String)&amp#27;[0m
+>>User enter telephone in telephone field as - 1234567890
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mUser enter telephone &amp#27;[0m&amp#27;[32m&amp#27;[1m"1234567890"&amp#27;[0m&amp#27;[32m in telephone text field&amp#27;[0m                   &amp#27;[90m# stepDefinations.Test_Register_StepDefinations.user_enter_telephone_in_telephone_text_field(java.lang.String)&amp#27;[0m
+>>User enter password in password field as - admin123
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mUser enter password &amp#27;[0m&amp#27;[32m&amp#27;[1m"admin123"&amp#27;[0m&amp#27;[32m in password text field&amp#27;[0m                       &amp#27;[90m# stepDefinations.Test_Register_StepDefinations.user_enter_password_in_password_text_field(java.lang.String)&amp#27;[0m
+>>User enter password in confirmed password field as - admin123
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mUser enter password &amp#27;[0m&amp#27;[32m&amp#27;[1m"admin123"&amp#27;[0m&amp#27;[32m in password confirm text field&amp#27;[0m               &amp#27;[90m# stepDefinations.Test_Register_StepDefinations.user_enter_password_in_password_confirm_text_field(java.lang.String)&amp#27;[0m
+>>User cliked privacy policy filed
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32muser select privacy police field&amp#27;[0m                                            &amp#27;[90m# stepDefinations.Test_Register_StepDefinations.user_select_privacy_police_field()&amp#27;[0m
+>>User clicked continue button
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mUser click on continue button&amp#27;[0m                                               &amp#27;[90m# stepDefinations.Test_Register_StepDefinations.user_click_on_continue_button()&amp#27;[0m
+>>Account successfully created
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mAccount gets successfully created&amp#27;[0m                                          &amp#27;[90m# stepDefinations.Test_Register_StepDefinations.account_gets_successfully_created()&amp#27;[0m
+++ Browser get closed for scenario - Register with mandatory field
+]]></system-out>
+  </testcase>
+  <testcase name="Register with all the field" classname="Register functionality." time="0.074">
+    <system-out><![CDATA[
+@all
+Scenario: Register with all the field                                             &amp#27;[90m# src/test/resorces/features/Register.feature:19&amp#27;[0m
+++ Browser get opened for scenario - Register with all the field
+>>User navigated to the register account page
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mUser navagate to the register account page&amp#27;[0m                                &amp#27;[90m# stepDefinations.Test_Register_StepDefinations.user_navagate_to_the_register_account_page()&amp#27;[0m
+>>Usr enter first name field as - anil
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mUser enter firstname &amp#27;[0m&amp#27;[32m&amp#27;[1m"anil"&amp#27;[0m&amp#27;[32m in firstname text field&amp#27;[0m                        &amp#27;[90m# stepDefinations.Test_Register_StepDefinations.user_enter_firstname_in_firstname_text_field(java.lang.String)&amp#27;[0m
+>>Usr enter last name field as - adhav
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mUser enter lastname &amp#27;[0m&amp#27;[32m&amp#27;[1m"adhav"&amp#27;[0m&amp#27;[32m in lastname text field&amp#27;[0m                          &amp#27;[90m# stepDefinations.Test_Register_StepDefinations.user_enter_lastname_in_lastname_text_field(java.lang.String)&amp#27;[0m
+>>User enter emailid in email field as - aniladhav324@gmail.com
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mUser enter emailaddress &amp#27;[0m&amp#27;[32m&amp#27;[1m"aniladhav324@gmail.com"&amp#27;[0m&amp#27;[32m in emailaddress text field&amp#27;[0m &amp#27;[90m# stepDefinations.Test_Register_StepDefinations.user_enter_emailaddress_in_emailaddress_text_field(java.lang.String)&amp#27;[0m
+>>User enter telephone in telephone field as - 1234567890
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mUser enter telephone &amp#27;[0m&amp#27;[32m&amp#27;[1m"1234567890"&amp#27;[0m&amp#27;[32m in telephone text field&amp#27;[0m                   &amp#27;[90m# stepDefinations.Test_Register_StepDefinations.user_enter_telephone_in_telephone_text_field(java.lang.String)&amp#27;[0m
+>>User enter password in password field as - admin123
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mUser enter password &amp#27;[0m&amp#27;[32m&amp#27;[1m"admin123"&amp#27;[0m&amp#27;[32m in password text field&amp#27;[0m                       &amp#27;[90m# stepDefinations.Test_Register_StepDefinations.user_enter_password_in_password_text_field(java.lang.String)&amp#27;[0m
+>>User enter password in confirmed password field as - admin123
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mUser enter password &amp#27;[0m&amp#27;[32m&amp#27;[1m"admin123"&amp#27;[0m&amp#27;[32m in password confirm text field&amp#27;[0m               &amp#27;[90m# stepDefinations.Test_Register_StepDefinations.user_enter_password_in_password_confirm_text_field(java.lang.String)&amp#27;[0m
+>>Selected yes for newsletter
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mSelect yes for newsletter&amp#27;[0m                                                   &amp#27;[90m# stepDefinations.Test_Register_StepDefinations.select_yes_for_newsletter()&amp#27;[0m
+>>User cliked privacy policy filed
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32muser select privacy police field&amp#27;[0m                                            &amp#27;[90m# stepDefinations.Test_Register_StepDefinations.user_select_privacy_police_field()&amp#27;[0m
+>>User clicked continue button
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mUser click on continue button&amp#27;[0m                                               &amp#27;[90m# stepDefinations.Test_Register_StepDefinations.user_click_on_continue_button()&amp#27;[0m
+>>Account successfully created
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mAccount gets successfully created&amp#27;[0m                                          &amp#27;[90m# stepDefinations.Test_Register_StepDefinations.account_gets_successfully_created()&amp#27;[0m
+++ Browser get closed for scenario - Register with all the field
+]]></system-out>
+  </testcase>
+  <testcase name="Rgister without providing any field" classname="Register functionality." time="0.062">
+    <system-out><![CDATA[
+@all
+Scenario: Rgister without providing any field                   &amp#27;[90m# src/test/resorces/features/Register.feature:32&amp#27;[0m
+++ Browser get opened for scenario - Rgister without providing any field
+>>User navigated to the register account page
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mUser navagate to the register account page&amp#27;[0m              &amp#27;[90m# stepDefinations.Test_Register_StepDefinations.user_navagate_to_the_register_account_page()&amp#27;[0m
+>>user has not enter any details to any field
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32muser do not enter any details to any field&amp#27;[0m               &amp#27;[90m# stepDefinations.Test_Register_StepDefinations.user_do_not_enter_any_details_to_any_field()&amp#27;[0m
+>>User clicked on continue button
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mClicks on continue button&amp#27;[0m                                 &amp#27;[90m# stepDefinations.Test_Register_StepDefinations.clicks_on_continue_button()&amp#27;[0m
+>>Warning massages should be displayed for manditory field
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mWarning massages should be displayed for manditory field&amp#27;[0m &amp#27;[90m# stepDefinations.Test_Register_StepDefinations.warning_massages_should_be_displayed_for_manditory_field()&amp#27;[0m
+++ Browser get closed for scenario - Rgister without providing any field
+]]></system-out>
+  </testcase>
+  <testcase name="Register with duplicate email address" classname="Register functionality." time="0.157">
+    <system-out><![CDATA[
+@all
+Scenario: Register with duplicate email address                                   &amp#27;[90m# src/test/resorces/features/Register.feature:38&amp#27;[0m
+++ Browser get opened for scenario - Register with duplicate email address
+>>User navigated to the register account page
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mUser navagate to the register account page&amp#27;[0m                                &amp#27;[90m# stepDefinations.Test_Register_StepDefinations.user_navagate_to_the_register_account_page()&amp#27;[0m
+>>Usr enter first name field as - anil
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mUser enter firstname &amp#27;[0m&amp#27;[32m&amp#27;[1m"anil"&amp#27;[0m&amp#27;[32m in firstname text field&amp#27;[0m                        &amp#27;[90m# stepDefinations.Test_Register_StepDefinations.user_enter_firstname_in_firstname_text_field(java.lang.String)&amp#27;[0m
+>>Usr enter last name field as - adhav
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mUser enter lastname &amp#27;[0m&amp#27;[32m&amp#27;[1m"adhav"&amp#27;[0m&amp#27;[32m in lastname text field&amp#27;[0m                          &amp#27;[90m# stepDefinations.Test_Register_StepDefinations.user_enter_lastname_in_lastname_text_field(java.lang.String)&amp#27;[0m
+>>User enter emailid in email field as - aniladhav324@gmail.com
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mUser enter emailaddress &amp#27;[0m&amp#27;[32m&amp#27;[1m"aniladhav324@gmail.com"&amp#27;[0m&amp#27;[32m in emailaddress text field&amp#27;[0m &amp#27;[90m# stepDefinations.Test_Register_StepDefinations.user_enter_emailaddress_in_emailaddress_text_field(java.lang.String)&amp#27;[0m
+>>User enter telephone in telephone field as - 1234567890
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mUser enter telephone &amp#27;[0m&amp#27;[32m&amp#27;[1m"1234567890"&amp#27;[0m&amp#27;[32m in telephone text field&amp#27;[0m                   &amp#27;[90m# stepDefinations.Test_Register_StepDefinations.user_enter_telephone_in_telephone_text_field(java.lang.String)&amp#27;[0m
+>>User enter password in password field as - admin123
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mUser enter password &amp#27;[0m&amp#27;[32m&amp#27;[1m"admin123"&amp#27;[0m&amp#27;[32m in password text field&amp#27;[0m                       &amp#27;[90m# stepDefinations.Test_Register_StepDefinations.user_enter_password_in_password_text_field(java.lang.String)&amp#27;[0m
+>>User enter password in confirmed password field as - admin123
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mUser enter password &amp#27;[0m&amp#27;[32m&amp#27;[1m"admin123"&amp#27;[0m&amp#27;[32m in password confirm text field&amp#27;[0m               &amp#27;[90m# stepDefinations.Test_Register_StepDefinations.user_enter_password_in_password_confirm_text_field(java.lang.String)&amp#27;[0m
+>>Selected yes for newsletter
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mSelect yes for newsletter&amp#27;[0m                                                   &amp#27;[90m# stepDefinations.Test_Register_StepDefinations.select_yes_for_newsletter()&amp#27;[0m
+>>User cliked privacy policy filed
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32muser select privacy police field&amp#27;[0m                                            &amp#27;[90m# stepDefinations.Test_Register_StepDefinations.user_select_privacy_police_field()&amp#27;[0m
+>>User clicked continue button
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mUser click on continue button&amp#27;[0m                                               &amp#27;[90m# stepDefinations.Test_Register_StepDefinations.user_click_on_continue_button()&amp#27;[0m
+>>Warning massage about the duplicate email address should be displayed
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mWarning massage about the duplicate email address should be displayed&amp#27;[0m      &amp#27;[90m# stepDefinations.Test_Register_StepDefinations.warning_massage_about_the_duplicate_email_address_should_be_displayed()&amp#27;[0m
+++ Browser get closed for scenario - Register with duplicate email address
+]]></system-out>
+  </testcase>
+  <testcase name="Register the user with mandatory all the field" classname="Register functionality." time="0.069">
+    <system-out><![CDATA[
+@all
+Scenario: Register the user with mandatory all the field &amp#27;[90m# src/test/resorces/features/Register.feature:51&amp#27;[0m
+++ Browser get opened for scenario - Register the user with mandatory all the field
+>>User navigated to the register account page
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mUser navagate to the register account page&amp#27;[0m       &amp#27;[90m# stepDefinations.Test_Register_StepDefinations.user_navagate_to_the_register_account_page()&amp#27;[0m
+user enter the firstname: anil
+user enter the lastname: adhav
+user enter the emailaddress: aniladhav324@gmail
+user enter the telephone: 1234567890
+user enter the password: admin123
+user enter the confirmed password: admin123
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32muser enter the below details&amp#27;[0m                      &amp#27;[90m# stepDefinations.Test_Register_StepDefinations.user_enter_the_below_details(io.cucumber.datatable.DataTable)&amp#27;[0m
+    | firstname    | anil               |
+    | lastname     | adhav              |
+    | emailaddress | aniladhav324@gmail |
+    | telephone    | 1234567890         |
+    | password     | admin123           |
+>>User cliked privacy policy filed
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32muser select privacy police field&amp#27;[0m                   &amp#27;[90m# stepDefinations.Test_Register_StepDefinations.user_select_privacy_police_field()&amp#27;[0m
+>>User clicked continue button
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mUser click on continue button&amp#27;[0m                      &amp#27;[90m# stepDefinations.Test_Register_StepDefinations.user_click_on_continue_button()&amp#27;[0m
+>>Account successfully created
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mAccount gets successfully created&amp#27;[0m                 &amp#27;[90m# stepDefinations.Test_Register_StepDefinations.account_gets_successfully_created()&amp#27;[0m
+++ Browser get closed for scenario - Register the user with mandatory all the field
+]]></system-out>
+  </testcase>
+</testsuite>
